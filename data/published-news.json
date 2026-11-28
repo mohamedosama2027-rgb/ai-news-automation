@@ -4752,7 +4752,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-26T23:45:34.402Z"
+    "performanceCheckedAt": "2026-11-28T22:06:31.087Z"
   },
   {
     "title": "Falcon by Vybe",
@@ -4798,7 +4798,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-26T23:45:34.418Z"
+    "performanceCheckedAt": "2026-11-28T22:06:31.055Z"
   },
   {
     "title": "CallNexAI AI Receptionist",
@@ -4885,6 +4885,50 @@
         "exactly",
         "filler",
         "history"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-11-28T22:06:31.075Z"
+  },
+  {
+    "title": "AITL",
+    "productIdentity": "aitl",
+    "description": "Curated AI tools, filtered by your goal, budget & stack. AITL (Artificial Intelligence Tools List) is a free, curated directory of AI tools for anyone. Filter by use case, category, role, price or integrations like Zapier and Make. Every tool is reviewed by an editor and checked against official sources. Product Hunt topics: Productivity, SaaS, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/aitl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/MPPXYFJTDEBGP3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122126453247487454",
+    "facebookPublishedAt": "2026-11-28T22:07:32.131Z",
+    "publishedAt": "2026-11-28T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/aitl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 31738798,
+    "imageUrl": "https://images.pexels.com/photos/31738798/pexels-photo-31738798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/modern-digital-trading-workspace-with-charts-31738798/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "against",
+        "anyone",
+        "budget",
+        "category",
+        "checked",
+        "curated",
+        "directory",
+        "editor",
+        "every",
+        "filter",
+        "filtered",
+        "integrations"
       ]
     }
   }
