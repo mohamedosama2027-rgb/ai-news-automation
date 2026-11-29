@@ -4844,7 +4844,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-27T23:23:16.565Z"
+    "performanceCheckedAt": "2026-11-29T22:07:15.258Z"
   },
   {
     "title": "Speaky Box",
@@ -4892,7 +4892,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-28T22:06:31.075Z"
+    "performanceCheckedAt": "2026-11-29T22:07:15.154Z"
   },
   {
     "title": "AITL",
@@ -4929,6 +4929,52 @@
         "filter",
         "filtered",
         "integrations"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-11-29T22:07:15.116Z"
+  },
+  {
+    "title": "PromptToInvoice",
+    "productIdentity": "prompttoinvoice",
+    "description": "AI-powered prompt to client-ready PDF invoice in 5 seconds. PromptToInvoice eliminates bloated billing forms. Just type a natural prompt like \"Bill Acme Corp $2,500 for backend engineering, Net 15\" and get a clean, single-page A4 PDF invoice with your logo, tax, and signature instantly. Features: - Natural Language Input: Automatically parses line items, tax, discounts, and payment terms. - A4 Page: Custom aligned format. - Multi-Currency: Supports USD ($), EUR (€), GBP (£), and BDT (৳). - Free Tier: 3 free invoices every month, no credit card required. Product Hunt topics: Productivity, Fintech, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/prompttoinvoice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/G32VGLQ74DEDZR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122126662905487454",
+    "facebookPublishedAt": "2026-11-29T22:08:16.867Z",
+    "publishedAt": "2026-11-29T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/prompttoinvoice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 38783385,
+    "imageUrl": "https://images.pexels.com/photos/38783385/pexels-photo-38783385.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/polish-banknotes-with-invoices-and-calculator-38783385/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [
+        "POLICY"
+      ],
+      "specificWords": [
+        "500",
+        "ai-powered",
+        "aligned",
+        "automatically",
+        "backend",
+        "billing",
+        "bloated",
+        "clean",
+        "client-ready",
+        "credit",
+        "custom",
+        "discounts"
       ]
     }
   }
