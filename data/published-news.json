@@ -4892,7 +4892,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-29T22:07:15.154Z"
+    "performanceCheckedAt": "2026-12-01T05:43:24.640Z"
   },
   {
     "title": "AITL",
@@ -4936,7 +4936,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-11-29T22:07:15.116Z"
+    "performanceCheckedAt": "2026-12-01T05:43:24.525Z"
   },
   {
     "title": "PromptToInvoice",
@@ -4975,6 +4975,54 @@
         "credit",
         "custom",
         "discounts"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-01T05:43:24.528Z"
+  },
+  {
+    "title": "AI SUPER ONE",
+    "productIdentity": "ai super one",
+    "description": "One AI, five divisions, one flow — it gives you time back. AI SUPER ONE replaces the stack of disconnected AI tools solo owners and creators juggle today. One AI runs five divisions — Business Hub, Social Studio, Money Manager, Career Builder, Business Creator — in a single flow: ONE Flow. Its signature feature, Time Back, banks the minutes every task saves you. Your Got-To List holds what you never get to — family dinner, a hike, calling Mom — and when your balance covers one, ONE AI nudges you to take it. Free to start; paid plans up to $49/mo. Product Hunt topics: Productivity, SaaS, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/ai-super-one?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/5PT23ZTDPELIIU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_BUSINESS_TOOLS",
+    "facebookPostId": "1277980028738225_122127007977487454",
+    "facebookPublishedAt": "2026-12-01T05:45:10.996Z",
+    "publishedAt": "2026-11-30T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/ai-super-one?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 16094044,
+    "imageUrl": "https://images.pexels.com/photos/16094044/pexels-photo-16094044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/man-using-laptop-wit-chat-gpt-16094044/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "united_nations"
+      ],
+      "events": [
+        "POLICY"
+      ],
+      "specificWords": [
+        "balance",
+        "banks",
+        "builder",
+        "calling",
+        "career",
+        "covers",
+        "creator",
+        "creators",
+        "dinner",
+        "disconnected",
+        "divisions",
+        "every"
       ]
     }
   }
