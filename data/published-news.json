@@ -4936,7 +4936,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-01T05:43:24.525Z"
+    "performanceCheckedAt": "2026-12-02T13:03:43.822Z"
   },
   {
     "title": "PromptToInvoice",
@@ -4982,7 +4982,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-01T05:43:24.528Z"
+    "performanceCheckedAt": "2026-12-02T13:03:43.828Z"
   },
   {
     "title": "AI SUPER ONE",
@@ -5023,6 +5023,53 @@
         "disconnected",
         "divisions",
         "every"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-02T13:03:43.825Z"
+  },
+  {
+    "title": "ReviewRadar AI",
+    "productIdentity": "reviewradar ai",
+    "description": "Export Amazon/Etsy/Shopify reviews & fix 1-star SKU defects. Stop paying $99/mo just to read competitor reviews. ReviewRadar AI exports Amazon, Etsy & Shopify reviews to clean Excel CSV free forever inside Chrome Side Panel—plus pinpoints defective SKU variants and writes bilingual 1688/Alibaba ODM fix specs. Product Hunt topics: Productivity, Artificial Intelligence, E-Commerce Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/reviewradar-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/NJLZ7LXBZFMWMF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_RETAIL_TOOLS",
+    "facebookPostId": "1277980028738225_122127340677487454",
+    "facebookPublishedAt": "2026-12-02T13:05:26.642Z",
+    "publishedAt": "2026-12-02T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/reviewradar-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 36950633,
+    "imageUrl": "https://images.pexels.com/photos/36950633/pexels-photo-36950633.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/analyst-using-tablet-for-data-visualization-36950633/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "alibaba",
+        "amazon"
+      ],
+      "events": [],
+      "specificWords": [
+        "1-star",
+        "1688",
+        "alibaba",
+        "amazon",
+        "bilingual",
+        "chrome",
+        "clean",
+        "competitor",
+        "defective",
+        "defects",
+        "e-commerce",
+        "excel"
       ]
     }
   }
