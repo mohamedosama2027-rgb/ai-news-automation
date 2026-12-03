@@ -4982,7 +4982,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-02T13:03:43.828Z"
+    "performanceCheckedAt": "2026-12-03T17:12:36.509Z"
   },
   {
     "title": "AI SUPER ONE",
@@ -5030,7 +5030,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-02T13:03:43.825Z"
+    "performanceCheckedAt": "2026-12-03T17:12:36.506Z"
   },
   {
     "title": "ReviewRadar AI",
@@ -5070,6 +5070,52 @@
         "defects",
         "e-commerce",
         "excel"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-03T17:12:36.502Z"
+  },
+  {
+    "title": "EXTREMELY Autonomous Agents",
+    "productIdentity": "extremely autonomous agents",
+    "description": "A free AI agency that runs your business on autopilot. A free, open-source desktop app that runs a team of AI agents for your business, on any AI plan, API key or local model. Agents build their own tools, sign up for their own accounts and fix what breaks. They only wait on you for a CAPTCHA. Product Hunt topics: Productivity, Open Source, Artificial Intelligence, GitHub Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/extremely-autonomous-agents?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/HQ5ZWTD4L6IVSA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_BUSINESS_TOOLS",
+    "facebookPostId": "1277980028738225_122127614745487454",
+    "facebookPublishedAt": "2026-12-03T17:14:25.591Z",
+    "publishedAt": "2026-12-03T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/extremely-autonomous-agents?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 34804017,
+    "imageUrl": "https://images.pexels.com/photos/34804017/pexels-photo-34804017.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-and-menu-options-34804017/",
+    "imageSource": "Pexels",
+    "imageScore": 6,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "accounts",
+        "agency",
+        "agents",
+        "autonomous",
+        "autopilot",
+        "breaks",
+        "build",
+        "captcha",
+        "desktop",
+        "extremely",
+        "github",
+        "listed"
       ]
     }
   }
