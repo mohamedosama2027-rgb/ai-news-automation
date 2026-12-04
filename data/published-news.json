@@ -5030,7 +5030,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-03T17:12:36.506Z"
+    "performanceCheckedAt": "2026-12-04T22:26:51.023Z"
   },
   {
     "title": "ReviewRadar AI",
@@ -5077,7 +5077,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-03T17:12:36.502Z"
+    "performanceCheckedAt": "2026-12-04T22:26:50.994Z"
   },
   {
     "title": "EXTREMELY Autonomous Agents",
@@ -5116,6 +5116,50 @@
         "extremely",
         "github",
         "listed"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-04T22:26:51.115Z"
+  },
+  {
+    "title": "finerd split",
+    "productIdentity": "finerd split",
+    "description": "An AI agent for splitting expenses in your group chat. Add finerd split to your existing WhatsApp, Telegram or iMessage group. Just type “I paid $300 for Airbnb” and the AI agent records the expense and calculates who owes whom. Get paid back without chasing anyone. No Splitwise, Tricount, or extra apps for friends. Free, in any currency. Product Hunt topics: Productivity, Personal Finance Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122127871587487454",
+    "facebookPublishedAt": "2026-12-04T22:28:18.658Z",
+    "publishedAt": "2026-12-04T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 34482029,
+    "imageUrl": "https://images.pexels.com/photos/34482029/pexels-photo-34482029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/analyzing-financial-market-data-on-smartphone-34482029/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "300",
+        "agent",
+        "airbnb",
+        "anyone",
+        "calculates",
+        "chasing",
+        "currency",
+        "existing",
+        "expense",
+        "expenses",
+        "extra",
+        "finance"
       ]
     }
   }
