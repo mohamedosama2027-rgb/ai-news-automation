@@ -4936,7 +4936,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-02T13:03:43.822Z"
+    "performanceCheckedAt": "2026-12-05T22:15:17.286Z"
   },
   {
     "title": "PromptToInvoice",
@@ -4982,7 +4982,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-03T17:12:36.509Z"
+    "performanceCheckedAt": "2026-12-05T22:15:17.511Z"
   },
   {
     "title": "AI SUPER ONE",
@@ -5160,6 +5160,52 @@
         "expenses",
         "extra",
         "finance"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-05T22:15:17.290Z"
+  },
+  {
+    "title": "Shape My Site",
+    "productIdentity": "shape my site",
+    "description": "AI Website Builder for Small Businesses. Website builder for local businesses that writes the site from the business's own Google reviews. Imports reviews, photos, hours and contact details from a Google Maps link, verifies every quote, and adds click-to-call, a lead form, cookie-free tracking, review insights, AI reply drafts and local SEO markup. Product Hunt topics: Marketing, SaaS, Website Builder Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/shape-my-site?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/7PIG5GXKD4M7WI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122128101735487454",
+    "facebookPublishedAt": "2026-12-05T22:16:04.211Z",
+    "publishedAt": "2026-12-05T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/shape-my-site?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 5410081,
+    "imageUrl": "https://images.pexels.com/photos/5410081/pexels-photo-5410081.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/pensive-woman-near-flowers-in-wrapper-5410081/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "google"
+      ],
+      "events": [],
+      "specificWords": [
+        "builder",
+        "businesses",
+        "click-to-call",
+        "contact",
+        "cookie-free",
+        "details",
+        "drafts",
+        "every",
+        "google",
+        "hours",
+        "imports",
+        "insights"
       ]
     }
   }
