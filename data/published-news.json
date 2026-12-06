@@ -5123,7 +5123,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-04T22:26:51.115Z"
+    "performanceCheckedAt": "2026-12-06T22:20:24.633Z"
   },
   {
     "title": "finerd split",
@@ -5167,7 +5167,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-05T22:15:17.290Z"
+    "performanceCheckedAt": "2026-12-06T22:20:24.729Z"
   },
   {
     "title": "Shape My Site",
@@ -5206,6 +5206,56 @@
         "hours",
         "imports",
         "insights"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-06T22:20:24.648Z"
+  },
+  {
+    "title": "Picked",
+    "productIdentity": "picked",
+    "description": "Say what you sell, get the local businesses that need it. Stop calling businesses that will never buy. Tell Picked what you sell and where: it finds the local businesses that need it now, each with proof quoted from their own site or Google profile (no website, outdated site, stopped Google Ads, hiring, bad reviews with no reply). Every Pick has the phone, the owner when named and a first message. Works in the app, in Claude and ChatGPT, and by API. Try it 3 days free. One plan at $49 a month, top ups that never expire. Product Hunt topics: Sales, Marketing, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/picked-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/M23NHGU6CNTSJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_HR_TOOLS",
+    "facebookPostId": "1277980028738225_122128322169487454",
+    "facebookPublishedAt": "2026-12-06T22:21:14.074Z",
+    "publishedAt": "2026-12-06T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/picked-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7580707,
+    "imageUrl": "https://images.pexels.com/photos/7580707/pexels-photo-7580707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/man-in-gray-suit-jacket-sitting-in-front-of-a-computer-7580707/",
+    "imageSource": "Pexels",
+    "imageScore": 5,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "events": [
+        "ACQUISITION"
+      ],
+      "specificWords": [
+        "businesses",
+        "calling",
+        "chatgpt",
+        "claude",
+        "every",
+        "expire",
+        "finds",
+        "first",
+        "google",
+        "hiring",
+        "listed",
+        "local"
       ]
     }
   }
