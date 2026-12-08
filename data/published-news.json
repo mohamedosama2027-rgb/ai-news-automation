@@ -5167,7 +5167,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-06T22:20:24.729Z"
+    "performanceCheckedAt": "2026-12-08T04:16:18.206Z"
   },
   {
     "title": "Shape My Site",
@@ -5213,7 +5213,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-06T22:20:24.648Z"
+    "performanceCheckedAt": "2026-12-08T04:16:18.203Z"
   },
   {
     "title": "Picked",
@@ -5256,6 +5256,52 @@
         "hiring",
         "listed",
         "local"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-08T04:16:18.354Z"
+  },
+  {
+    "title": "ShelfSocial",
+    "productIdentity": "shelfsocial",
+    "description": "A week of Instagram posts for your shop, in 2 minutes. Snap a product on your phone and ShelfSocial turns it into a styled Instagram post, writes the caption and hashtags, and schedules your week. Built for bottle shops, bakeries, florists, delis and boutiques. Free 3-day trial on iPhone, Android and web. Product Hunt topics: Android, Instagram, Marketing, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/shelfsocial?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/4BOMCFRIDFQEAZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122128581651487454",
+    "facebookPublishedAt": "2026-12-08T04:18:07.873Z",
+    "publishedAt": "2026-12-07T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/shelfsocial?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7289713,
+    "imageUrl": "https://images.pexels.com/photos/7289713/pexels-photo-7289713.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/man-in-white-dress-shirt-holding-iphone-7289713/",
+    "imageSource": "Pexels",
+    "imageScore": 7.5,
+    "topicFingerprint": {
+      "entities": [
+        "meta"
+      ],
+      "events": [],
+      "specificWords": [
+        "3-day",
+        "android",
+        "bakeries",
+        "bottle",
+        "boutiques",
+        "built",
+        "caption",
+        "delis",
+        "florists",
+        "hashtags",
+        "instagram",
+        "iphone"
       ]
     }
   }
