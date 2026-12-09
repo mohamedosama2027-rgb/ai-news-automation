@@ -4936,7 +4936,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-05T22:15:17.286Z"
+    "performanceCheckedAt": "2026-12-09T01:17:12.306Z"
   },
   {
     "title": "PromptToInvoice",
@@ -4982,7 +4982,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-05T22:15:17.511Z"
+    "performanceCheckedAt": "2026-12-09T01:17:12.302Z"
   },
   {
     "title": "AI SUPER ONE",
@@ -5030,7 +5030,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-04T22:26:51.023Z"
+    "performanceCheckedAt": "2026-12-09T01:17:12.368Z"
   },
   {
     "title": "ReviewRadar AI",
@@ -5077,7 +5077,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-04T22:26:50.994Z"
+    "performanceCheckedAt": "2026-12-09T01:15:25.617Z"
   },
   {
     "title": "EXTREMELY Autonomous Agents",
@@ -5123,7 +5123,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-06T22:20:24.633Z"
+    "performanceCheckedAt": "2026-12-09T01:15:25.563Z"
   },
   {
     "title": "finerd split",
@@ -5302,6 +5302,50 @@
         "hashtags",
         "instagram",
         "iphone"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-09T01:15:25.579Z"
+  },
+  {
+    "title": "Saku",
+    "productIdentity": "saku",
+    "description": "Hire AI employees. Let Saku manage them.. Build an AI workforce without the burden of managing one. Saku's Chief of Staff hires your AI employees, defines their KPIs, schedules their work, tracks performance and reports back to you. Higher efficiency. Lower overhead. Zero complex setup. You set the vision. Saku runs the team. Free to use: https://api.saku.team/app Product Hunt topics: Productivity, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/saku?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/RN5D67HHJ7QAY7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_PRODUCTIVITY_TOOLS",
+    "facebookPostId": "1277980028738225_122128759665487454",
+    "facebookPublishedAt": "2026-12-09T01:18:35.827Z",
+    "publishedAt": "2026-12-08T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/saku?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 8204311,
+    "imageUrl": "https://images.pexels.com/photos/8204311/pexels-photo-8204311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/computer-monitor-with-stock-exchange-figures-in-an-office-8204311/",
+    "imageSource": "Pexels",
+    "imageScore": 5,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "build",
+        "burden",
+        "chief",
+        "complex",
+        "defines",
+        "efficiency",
+        "employees",
+        "higher",
+        "hires",
+        "listed",
+        "lower",
+        "manage"
       ]
     }
   }
