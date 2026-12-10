@@ -5263,7 +5263,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-08T04:16:18.354Z"
+    "performanceCheckedAt": "2026-12-10T05:38:41.986Z"
   },
   {
     "title": "ShelfSocial",
@@ -5309,7 +5309,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-09T01:15:25.579Z"
+    "performanceCheckedAt": "2026-12-10T05:38:41.980Z"
   },
   {
     "title": "Saku",
@@ -5346,6 +5346,50 @@
         "listed",
         "lower",
         "manage"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-10T05:38:41.977Z"
+  },
+  {
+    "title": "Giftrove AI",
+    "productIdentity": "giftrove ai",
+    "description": "AI gift ideas for everyone on your list, chosen together. Describe each person and Giftrove AI suggests original, lesser-known gifts within your budget, with real store links. Share one list on WhatsApp: family or coworkers vote and the app splits the cost. Plus a free Secret Santa generator. No sign-up, no ads. Product Hunt topics: Android, Artificial Intelligence, Shopping Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/giftrove-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/GGGQGFOCILWKKQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122128981749487454",
+    "facebookPublishedAt": "2026-12-10T05:41:17.306Z",
+    "publishedAt": "2026-12-09T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/giftrove-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 5832635,
+    "imageUrl": "https://images.pexels.com/photos/5832635/pexels-photo-5832635.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/person-holding-a-box-with-white-ribbon-5832635/",
+    "imageSource": "Pexels",
+    "imageScore": 6.5,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "android",
+        "budget",
+        "chosen",
+        "coworkers",
+        "describe",
+        "everyone",
+        "family",
+        "generator",
+        "giftrove",
+        "gifts",
+        "ideas",
+        "lesser-known"
       ]
     }
   }
