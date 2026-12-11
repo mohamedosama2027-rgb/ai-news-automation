@@ -5309,7 +5309,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-10T05:38:41.980Z"
+    "performanceCheckedAt": "2026-12-11T07:34:20.066Z"
   },
   {
     "title": "Saku",
@@ -5353,7 +5353,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-10T05:38:41.977Z"
+    "performanceCheckedAt": "2026-12-11T07:34:20.098Z"
   },
   {
     "title": "Giftrove AI",
@@ -5390,6 +5390,52 @@
         "gifts",
         "ideas",
         "lesser-known"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-11T07:34:19.748Z"
+  },
+  {
+    "title": "BizNameLab",
+    "productIdentity": "biznamelab",
+    "description": "Free AI business name generator — catchy names in seconds. BizNameLab generates unique, creative and catchy business names in seconds with AI. Pick from 50+ categories — startup, brand, shop, YouTube and more — and browse industry name-idea lists and guides to help you choose the right name. Product Hunt topics: Productivity, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/biznamelab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/LU5CTJQW4BJQRO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_BUSINESS_TOOLS",
+    "facebookPostId": "1277980028738225_122129191191487454",
+    "facebookPublishedAt": "2026-12-11T07:35:36.495Z",
+    "publishedAt": "2026-12-10T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/biznamelab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7661184,
+    "imageUrl": "https://images.pexels.com/photos/7661184/pexels-photo-7661184.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/orange-and-blacks-texts-on-white-surface-7661184/",
+    "imageSource": "Pexels",
+    "imageScore": 9,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [
+        "RESEARCH"
+      ],
+      "specificWords": [
+        "biznamelab",
+        "brand",
+        "browse",
+        "catchy",
+        "categories",
+        "choose",
+        "creative",
+        "generates",
+        "generator",
+        "guides",
+        "listed",
+        "lists"
       ]
     }
   }
