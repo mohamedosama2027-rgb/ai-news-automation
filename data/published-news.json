@@ -5353,7 +5353,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-11T07:34:20.098Z"
+    "performanceCheckedAt": "2026-12-12T07:37:41.875Z"
   },
   {
     "title": "Giftrove AI",
@@ -5397,7 +5397,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-11T07:34:19.748Z"
+    "performanceCheckedAt": "2026-12-12T07:37:41.850Z"
   },
   {
     "title": "BizNameLab",
@@ -5436,6 +5436,52 @@
         "guides",
         "listed",
         "lists"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-12T07:37:41.848Z"
+  },
+  {
+    "title": "PromoteIT",
+    "productIdentity": "promoteit",
+    "description": "Turn cold outreach into warm conversations with AI agents. Most small businesses don't have a sales problem. They have a \"who do I even email?\" problem. PromoteIT turns cold outreach into warm conversations. Describe your ideal customer, and it finds the right decision-makers, writes each a personal email in English or Arabic, follows up and lines up meetings you confirm. Build personalised agent workflows or assign agents custom missions. Nothing goes out without your approval. A product of Inseyab Consulting 🚀 Try it free: https://promoteit.ai/ Product Hunt topics: Sales, Email Marketing, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/promoteit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/5POAUM3KYNTJSD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122129390517487454",
+    "facebookPublishedAt": "2026-12-12T07:38:46.331Z",
+    "publishedAt": "2026-12-11T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/promoteit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 17485353,
+    "imageUrl": "https://images.pexels.com/photos/17485353/pexels-photo-17485353.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/laptop-z-otwartym-panelem-sklepu-internetowego-shoper-17485353/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "ema"
+      ],
+      "events": [],
+      "specificWords": [
+        "agent",
+        "agents",
+        "approval",
+        "arabic",
+        "assign",
+        "build",
+        "businesses",
+        "confirm",
+        "consulting",
+        "conversations",
+        "custom",
+        "customer"
       ]
     }
   }
