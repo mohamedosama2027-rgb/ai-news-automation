@@ -5123,7 +5123,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-09T01:15:25.563Z"
+    "performanceCheckedAt": "2026-12-13T05:55:48.528Z"
   },
   {
     "title": "finerd split",
@@ -5167,7 +5167,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-08T04:16:18.206Z"
+    "performanceCheckedAt": "2026-12-13T05:55:48.523Z"
   },
   {
     "title": "Shape My Site",
@@ -5213,7 +5213,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-08T04:16:18.203Z"
+    "performanceCheckedAt": "2026-12-13T05:55:48.519Z"
   },
   {
     "title": "Picked",
@@ -5263,7 +5263,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-10T05:38:41.986Z"
+    "performanceCheckedAt": "2026-12-13T05:54:51.261Z"
   },
   {
     "title": "ShelfSocial",
@@ -5309,7 +5309,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-11T07:34:20.066Z"
+    "performanceCheckedAt": "2026-12-13T05:54:51.304Z"
   },
   {
     "title": "Saku",
@@ -5482,6 +5482,50 @@
         "conversations",
         "custom",
         "customer"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-13T05:54:51.292Z"
+  },
+  {
+    "title": "Escapor",
+    "productIdentity": "escapor",
+    "description": "Plan group trips without the 47-message group chat. The world is beautiful. Planning a trip with other people is not. Escapor fixes that part: everyone votes on where to go, then our planner, built on hundreds of real trips, lays out a day-by-day plan around your budget and your pace. Want it your way? Our AI agent adjusts it to your preferences. And unlike a chatbot, the whole group shares it: one place for the plan, the checklist and the costs. Free on iPhone and Android. Made in Europe by a small French-Bulgarian team. Product Hunt topics: Android, Productivity, Travel, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/escapor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/T72PGXGGCFQPVQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122129586207487454",
+    "facebookPublishedAt": "2026-12-13T05:56:45.387Z",
+    "publishedAt": "2026-12-12T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/escapor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 9943247,
+    "imageUrl": "https://images.pexels.com/photos/9943247/pexels-photo-9943247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/people-looking-at-a-piece-of-paper-9943247/",
+    "imageSource": "Pexels",
+    "imageScore": 5.5,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "47-message",
+        "adjusts",
+        "agent",
+        "android",
+        "around",
+        "beautiful",
+        "budget",
+        "built",
+        "chatbot",
+        "checklist",
+        "costs",
+        "day-by-day"
       ]
     }
   }
