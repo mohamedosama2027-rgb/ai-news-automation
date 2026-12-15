@@ -5443,7 +5443,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-12T07:37:41.848Z"
+    "performanceCheckedAt": "2026-12-15T11:57:43.106Z"
   },
   {
     "title": "PromoteIT",
@@ -5489,7 +5489,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-13T05:54:51.292Z"
+    "performanceCheckedAt": "2026-12-15T11:57:43.057Z"
   },
   {
     "title": "Escapor",
@@ -5526,6 +5526,52 @@
         "checklist",
         "costs",
         "day-by-day"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-15T11:57:43.006Z"
+  },
+  {
+    "title": "eksis",
+    "productIdentity": "eksis",
+    "description": "AI Agent + auto-DMs for your social inbox. eksis schedules posts to Instagram, TikTok, YouTube, Facebook, LinkedIn, X and more, answers comments and DMs in one inbox, and now has an AI Agent that replies to DMs from your own shop info. There's a Free plan, and Pro Eksis is $3 a month. Product Hunt topics: Social Media, Marketing, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/eksis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/EZ5CDFQEF7JQYO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122130017013487454",
+    "facebookPublishedAt": "2026-12-15T11:59:29.082Z",
+    "publishedAt": "2026-12-15T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/eksis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 36598869,
+    "imageUrl": "https://images.pexels.com/photos/36598869/pexels-photo-36598869.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/detailed-stock-market-analysis-workspace-36598869/",
+    "imageSource": "Pexels",
+    "imageScore": 5.5,
+    "topicFingerprint": {
+      "entities": [
+        "meta"
+      ],
+      "events": [],
+      "specificWords": [
+        "agent",
+        "answers",
+        "auto-dms",
+        "comments",
+        "eksis",
+        "facebook",
+        "inbox",
+        "instagram",
+        "linkedin",
+        "listed",
+        "marketing",
+        "media"
       ]
     }
   }
