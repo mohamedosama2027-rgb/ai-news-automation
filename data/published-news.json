@@ -5489,7 +5489,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-15T11:57:43.057Z"
+    "performanceCheckedAt": "2026-12-16T22:35:54.616Z"
   },
   {
     "title": "Escapor",
@@ -5533,7 +5533,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-15T11:57:43.006Z"
+    "performanceCheckedAt": "2026-12-16T22:35:54.613Z"
   },
   {
     "title": "eksis",
@@ -5619,6 +5619,54 @@
         "headings",
         "inline",
         "invisible"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-16T22:35:55.019Z"
+  },
+  {
+    "title": "Pemberley",
+    "productIdentity": "pemberley",
+    "description": "Claude Code for Marketing. Pemberley is Claude Code pointed at marketing. Paste a link and it goes through your business as a new customer would, reads your whole market, finds the audiences who’ll buy and prices every channel before you spend. Then it makes the ads, runs them in ad accounts you own and watches every dollar, pausing at the caps you set. You and your team stay in charge: roles, sign-offs and spend limits. Your first plan is free, with no signup. Product Hunt topics: Marketing, Advertising, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/pemberley?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/ZI2E5OK2LAXAG6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122130329745487454",
+    "facebookPublishedAt": "2026-12-16T22:37:37.264Z",
+    "publishedAt": "2026-12-16T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/pemberley?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 36950598,
+    "imageUrl": "https://images.pexels.com/photos/36950598/pexels-photo-36950598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/business-analysis-on-tablet-with-graphs-and-charts-36950598/",
+    "imageSource": "Pexels",
+    "imageScore": 6,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic"
+      ],
+      "events": [
+        "ACQUISITION"
+      ],
+      "specificWords": [
+        "accounts",
+        "advertising",
+        "audiences",
+        "channel",
+        "charge",
+        "claude",
+        "customer",
+        "dollar",
+        "every",
+        "finds",
+        "first",
+        "limits"
       ]
     }
   }
