@@ -5353,7 +5353,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-12T07:37:41.875Z"
+    "performanceCheckedAt": "2026-12-16T07:21:20.630Z"
   },
   {
     "title": "Giftrove AI",
@@ -5397,7 +5397,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-12T07:37:41.850Z"
+    "performanceCheckedAt": "2026-12-16T07:21:20.588Z"
   },
   {
     "title": "BizNameLab",
@@ -5572,6 +5572,53 @@
         "listed",
         "marketing",
         "media"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-16T07:21:20.584Z"
+  },
+  {
+    "title": "Clean Paste for WordPress",
+    "productIdentity": "clean paste for wordpress",
+    "description": "Paste from ChatGPT or Docs into WordPress, minus the junk. Clean Paste fixes the paste itself. Paste from ChatGPT, Notion, or Google Docs into WordPress and it removes invisible zero-width characters, span wrappers, and inline styles, while keeping headings, bold, links, and lists. Everything runs locally in your browser. Free, with a one-time Pro option for stripping UTM tracking parameters. Product Hunt topics: Chrome Extensions, Productivity, WordPress Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/clean-paste-for-wordpress?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/RLK5PNRIKZJWUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_PRODUCTIVITY_TOOLS",
+    "facebookPostId": "1277980028738225_122130192891487454",
+    "facebookPublishedAt": "2026-12-16T07:23:05.923Z",
+    "publishedAt": "2026-12-15T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/clean-paste-for-wordpress?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 8353774,
+    "imageUrl": "https://images.pexels.com/photos/8353774/pexels-photo-8353774.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/photo-of-workspace-with-two-monitors-and-keyboard-on-table-8353774/",
+    "imageSource": "Pexels",
+    "imageScore": 7.5,
+    "topicFingerprint": {
+      "entities": [
+        "google",
+        "openai"
+      ],
+      "events": [],
+      "specificWords": [
+        "browser",
+        "characters",
+        "chatgpt",
+        "chrome",
+        "clean",
+        "everything",
+        "extensions",
+        "fixes",
+        "google",
+        "headings",
+        "inline",
+        "invisible"
       ]
     }
   }
