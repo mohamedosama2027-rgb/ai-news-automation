@@ -5443,7 +5443,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-15T11:57:43.106Z"
+    "performanceCheckedAt": "2026-12-17T19:40:50.430Z"
   },
   {
     "title": "PromoteIT",
@@ -5579,7 +5579,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-16T07:21:20.584Z"
+    "performanceCheckedAt": "2026-12-17T19:40:50.423Z"
   },
   {
     "title": "Clean Paste for WordPress",
@@ -5667,6 +5667,56 @@
         "finds",
         "first",
         "limits"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-17T19:40:50.426Z"
+  },
+  {
+    "title": "Thauma 2.0",
+    "productIdentity": "thauma 2 0",
+    "description": "Compare 4 AI models side by side + 9 live AI leaderboards. Ask once and compare responses from up to 4 top AI models side by side—GPT, Claude, Gemini, DeepSeek and more. Thauma 2.0 adds 9 public AI model leaderboards with live pricing, 24 head-to-head model comparisons, free API calculators, and a unified API. Product Hunt topics: Productivity, Developer Tools, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/thauma?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/M3D77CBVGJU26W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_DEV_TOOLS",
+    "facebookPostId": "1277980028738225_122130493569487454",
+    "facebookPublishedAt": "2026-12-17T19:42:45.424Z",
+    "publishedAt": "2026-12-17T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/thauma?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 36598855,
+    "imageUrl": "https://images.pexels.com/photos/36598855/pexels-photo-36598855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/developer-reviewing-code-on-tablet-in-office-36598855/",
+    "imageSource": "Pexels",
+    "imageScore": 7.5,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic",
+        "deepseek",
+        "google"
+      ],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "calculators",
+        "claude",
+        "compare",
+        "comparisons",
+        "deepseek",
+        "developer",
+        "gemini",
+        "head-to-head",
+        "leaderboards",
+        "listed",
+        "model",
+        "models"
       ]
     }
   }
