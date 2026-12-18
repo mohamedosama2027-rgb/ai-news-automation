@@ -5626,7 +5626,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-16T22:35:55.019Z"
+    "performanceCheckedAt": "2026-12-18T19:41:47.218Z"
   },
   {
     "title": "Pemberley",
@@ -5674,7 +5674,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-17T19:40:50.426Z"
+    "performanceCheckedAt": "2026-12-18T19:41:47.250Z"
   },
   {
     "title": "Thauma 2.0",
@@ -5717,6 +5717,54 @@
         "listed",
         "model",
         "models"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-18T19:41:47.282Z"
+  },
+  {
+    "title": "ReDegist • Reddit Summarized",
+    "productIdentity": "redegist reddit summarized",
+    "description": "Reddit's best conversations, summarized in your inbox. ReDegist follows the subreddits you choose, filters out the noise, and emails you a smart summary — daily or weekly, at your chosen hour. What makes it different: summaries translated into 12 languages, 5 summary styles, custom timing and detailed stats. The free plan includes 1 subreddit and weekly digests, no credit card required. Premium starts at $4.99/month or $39.99/year for 20 subreddits. Built for founders, developers and researchers who want Reddit's signal without the endless scroll. Product Hunt topics: Email, Productivity, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/redegist-reddit-summarized?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/XQK5YG55WSCYAN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_PRODUCTIVITY_TOOLS",
+    "facebookPostId": "1277980028738225_122130686667487454",
+    "facebookPublishedAt": "2026-12-18T19:43:22.867Z",
+    "publishedAt": "2026-12-18T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/redegist-reddit-summarized?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 374074,
+    "imageUrl": "https://images.pexels.com/photos/374074/pexels-photo-374074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/person-using-macbook-pro-374074/",
+    "imageSource": "Pexels",
+    "imageScore": 5,
+    "topicFingerprint": {
+      "entities": [
+        "ema"
+      ],
+      "events": [
+        "RESEARCH"
+      ],
+      "specificWords": [
+        "built",
+        "choose",
+        "chosen",
+        "conversations",
+        "credit",
+        "custom",
+        "daily",
+        "detailed",
+        "developers",
+        "different",
+        "digests",
+        "email"
       ]
     }
   }
