@@ -5397,7 +5397,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-16T07:21:20.588Z"
+    "performanceCheckedAt": "2026-12-19T19:05:41.206Z"
   },
   {
     "title": "BizNameLab",
@@ -5443,7 +5443,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-17T19:40:50.430Z"
+    "performanceCheckedAt": "2026-12-19T19:05:41.212Z"
   },
   {
     "title": "PromoteIT",
@@ -5489,7 +5489,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-16T22:35:54.616Z"
+    "performanceCheckedAt": "2026-12-19T19:05:41.198Z"
   },
   {
     "title": "Escapor",
@@ -5533,7 +5533,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-16T22:35:54.613Z"
+    "performanceCheckedAt": "2026-12-19T19:03:55.395Z"
   },
   {
     "title": "eksis",
@@ -5579,7 +5579,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-17T19:40:50.423Z"
+    "performanceCheckedAt": "2026-12-19T19:03:55.287Z"
   },
   {
     "title": "Clean Paste for WordPress",
@@ -5765,6 +5765,55 @@
         "different",
         "digests",
         "email"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-19T19:03:55.324Z"
+  },
+  {
+    "title": "Helix GTM",
+    "productIdentity": "helix gtm",
+    "description": "Each GTM task as an AI tool. For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web. Product Hunt topics: Marketing, Growth Hacking, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122130864135487454",
+    "facebookPublishedAt": "2026-12-19T19:06:42.704Z",
+    "publishedAt": "2026-12-19T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7688100,
+    "imageUrl": "https://images.pexels.com/photos/7688100/pexels-photo-7688100.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/people-working-with-documents-in-an-office-7688100/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic",
+        "openai"
+      ],
+      "events": [
+        "HACK"
+      ],
+      "specificWords": [
+        "answer",
+        "b2b",
+        "browser",
+        "chatgpt",
+        "claude",
+        "firms",
+        "fixed",
+        "founders",
+        "growth",
+        "growth-stage",
+        "hacking",
+        "helix"
       ]
     }
   }
