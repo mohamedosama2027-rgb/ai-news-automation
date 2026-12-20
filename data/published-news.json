@@ -5724,7 +5724,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-18T19:41:47.282Z"
+    "performanceCheckedAt": "2026-12-20T19:15:19.825Z"
   },
   {
     "title": "ReDegist • Reddit Summarized",
@@ -5772,7 +5772,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-19T19:03:55.324Z"
+    "performanceCheckedAt": "2026-12-20T19:15:19.785Z"
   },
   {
     "title": "Helix GTM",
@@ -5814,6 +5814,52 @@
         "growth-stage",
         "hacking",
         "helix"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-20T19:15:19.806Z"
+  },
+  {
+    "title": "Buzzimo",
+    "productIdentity": "buzzimo",
+    "description": "AI sales assistant for your website. Paste your store URL and get an AI sales agent that sits on your website as a lightweight chat bubble, trained on your real products, prices, and policies in 30 seconds. Shoppers can add items straight to cart on Shopify and WooCommerce, chat naturally in English, Hindi, or Hinglish, and never get guessed prices. High-intent leads trigger instant emails plus a daily report of unanswered gaps. Free forever plan (20 chats/mo), installed in 2 minutes with one script tag. Product Hunt topics: Sales, SaaS, E-Commerce Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/buzzimo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/FEMSH5T4NGY4BG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_RETAIL_TOOLS",
+    "facebookPostId": "1277980028738225_122131056465487454",
+    "facebookPublishedAt": "2026-12-20T19:16:15.927Z",
+    "publishedAt": "2026-12-20T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/buzzimo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 32831065,
+    "imageUrl": "https://images.pexels.com/photos/32831065/pexels-photo-32831065.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/woman-multitasking-with-phone-and-online-shopping-32831065/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "ema"
+      ],
+      "events": [],
+      "specificWords": [
+        "agent",
+        "assistant",
+        "bubble",
+        "buzzimo",
+        "chats",
+        "daily",
+        "e-commerce",
+        "emails",
+        "english",
+        "forever",
+        "guessed",
+        "high-intent"
       ]
     }
   }
