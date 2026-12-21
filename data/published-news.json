@@ -5772,7 +5772,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-20T19:15:19.785Z"
+    "performanceCheckedAt": "2026-12-21T22:31:03.338Z"
   },
   {
     "title": "Helix GTM",
@@ -5821,7 +5821,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-20T19:15:19.806Z"
+    "performanceCheckedAt": "2026-12-21T22:31:03.393Z"
   },
   {
     "title": "Buzzimo",
@@ -5860,6 +5860,54 @@
         "forever",
         "guessed",
         "high-intent"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-21T22:31:03.389Z"
+  },
+  {
+    "title": "resk-llm-ts",
+    "productIdentity": "resk-llm-ts",
+    "description": "Prompt-injection defense for Node and Bun. Zero-dependency TypeScript pipeline for prompt-injection detection in Node and Bun: 11 attack-specific detectors, Express/Hono middleware, role-based ACL, multi-turn escalation tracking and an OpenAI wrapper that scans input and validates output. Open source on npm as resk-llm-ts. Product Hunt topics: Productivity Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/resk-llm-ts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/W2GFJRPJL5A3N5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_PRODUCTIVITY_TOOLS",
+    "facebookPostId": "1277980028738225_122131244829487454",
+    "facebookPublishedAt": "2026-12-21T22:32:29.060Z",
+    "publishedAt": "2026-12-21T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/resk-llm-ts?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 41691704,
+    "imageUrl": "https://images.pexels.com/photos/41691704/pexels-photo-41691704.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/close-up-view-of-computer-programming-code-41691704/",
+    "imageSource": "Pexels",
+    "imageScore": 7.5,
+    "topicFingerprint": {
+      "entities": [
+        "openai"
+      ],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "attack-specific",
+        "defense",
+        "detection",
+        "detectors",
+        "escalation",
+        "express",
+        "input",
+        "listed",
+        "middleware",
+        "multi-turn",
+        "openai",
+        "output"
       ]
     }
   }
