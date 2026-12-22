@@ -5674,7 +5674,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-18T19:41:47.250Z"
+    "performanceCheckedAt": "2026-12-22T20:48:04.900Z"
   },
   {
     "title": "Thauma 2.0",
@@ -5724,7 +5724,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-20T19:15:19.825Z"
+    "performanceCheckedAt": "2026-12-22T20:48:04.868Z"
   },
   {
     "title": "ReDegist • Reddit Summarized",
@@ -5908,6 +5908,53 @@
         "multi-turn",
         "openai",
         "output"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-22T20:48:04.871Z"
+  },
+  {
+    "title": "Usage Harbor",
+    "productIdentity": "usage harbor",
+    "description": "See usage and cost across 45 AI coding tools in one place. Usage Harbor is a free, open source desktop app for people who use more than one AI coding tool or account. It reads the logs already on your computer to show usage and cost across 45 tools, and how much of your Claude Code, Codex and Copilot plans is left. New in 2.5: estimate what a run could cost before you start it. No sign up, no telemetry. For macOS, Windows and Linux. Product Hunt topics: Open Source, Developer Tools, Artificial Intelligence, GitHub Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/usage-harbor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/M5MFDHFXCACULG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_DEV_TOOLS",
+    "facebookPostId": "1277980028738225_122131424091487454",
+    "facebookPublishedAt": "2026-12-22T20:49:45.948Z",
+    "publishedAt": "2026-12-22T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/usage-harbor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7325498,
+    "imageUrl": "https://images.pexels.com/photos/7325498/pexels-photo-7325498.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/computer-program-on-computer-screen-7325498/",
+    "imageSource": "Pexels",
+    "imageScore": 5,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic",
+        "microsoft"
+      ],
+      "events": [],
+      "specificWords": [
+        "account",
+        "across",
+        "already",
+        "claude",
+        "codex",
+        "coding",
+        "computer",
+        "copilot",
+        "desktop",
+        "developer",
+        "estimate",
+        "github"
       ]
     }
   }
