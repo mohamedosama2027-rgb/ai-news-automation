@@ -5915,7 +5915,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-24T20:34:52.315Z"
+    "performanceCheckedAt": "2026-12-26T19:23:13.940Z"
   },
   {
     "title": "Usage Harbor",
@@ -5962,7 +5962,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-24T20:34:52.369Z"
+    "performanceCheckedAt": "2026-12-26T19:23:13.970Z"
   },
   {
     "title": "PageClues",
@@ -6002,6 +6002,54 @@
         "overviews",
         "pageclues",
         "perplexity"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-26T19:23:14.001Z"
+  },
+  {
+    "title": "Auralyne",
+    "productIdentity": "auralyne",
+    "description": "Run local AI models and connect them to your everyday tools.. Auralyne makes local AI accessible to everyone. No technical knowledge or complex setup required. Run AI models on your own computer, automatically optimized for your hardware and needs. Connect tools like Gmail, Google Calendar and Google Drive through MCP. Free, open source, private by design, with zero telemetry. Product Hunt topics: Developer Tools, Artificial Intelligence, Tech Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/auralyne?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/OCO2KYEROTKCSS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_DEV_TOOLS",
+    "facebookPostId": "1277980028738225_122132084841487454",
+    "facebookPublishedAt": "2026-12-26T19:24:11.297Z",
+    "publishedAt": "2026-12-26T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/auralyne?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 1181279,
+    "imageUrl": "https://images.pexels.com/photos/1181279/pexels-photo-1181279.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/woman-using-laptop-1181279/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "google"
+      ],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "accessible",
+        "auralyne",
+        "automatically",
+        "calendar",
+        "complex",
+        "computer",
+        "connect",
+        "design",
+        "developer",
+        "drive",
+        "everyday",
+        "everyone"
       ]
     }
   }
