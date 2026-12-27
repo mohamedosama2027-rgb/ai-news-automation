@@ -5962,7 +5962,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-26T19:23:13.970Z"
+    "performanceCheckedAt": "2026-12-27T19:38:22.052Z"
   },
   {
     "title": "PageClues",
@@ -6009,7 +6009,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-26T19:23:14.001Z"
+    "performanceCheckedAt": "2026-12-27T19:38:21.893Z"
   },
   {
     "title": "Auralyne",
@@ -6050,6 +6050,52 @@
         "drive",
         "everyday",
         "everyone"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-27T19:38:22.539Z"
+  },
+  {
+    "title": "Stillo",
+    "productIdentity": "stillo",
+    "description": "Quiet React components you own, with rules for your AI. 73 React components and 32 whole blocks: calendar, data table, chat, dock, sign in, invoices and more. One command copies the source into your project, so you can change everything. It also writes the design rules into AGENTS.md, so Claude Code, Cursor and Codex build new screens in the same calm look. Light and dark, touch and keyboard. React 19 and Tailwind CSS 4. Free, MIT. Product Hunt topics: Design Tools, Open Source, Developer Tools, GitHub Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/stillo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/IRV725RIGFHL2B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_DEV_TOOLS",
+    "facebookPostId": "1277980028738225_122132264337487454",
+    "facebookPublishedAt": "2026-12-27T19:39:21.640Z",
+    "publishedAt": "2026-12-27T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/stillo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 36706460,
+    "imageUrl": "https://images.pexels.com/photos/36706460/pexels-photo-36706460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/developer-working-on-code-in-a-modern-office-36706460/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "anthropic"
+      ],
+      "events": [],
+      "specificWords": [
+        "agents",
+        "blocks",
+        "build",
+        "calendar",
+        "change",
+        "claude",
+        "codex",
+        "command",
+        "components",
+        "copies",
+        "cursor",
+        "design"
       ]
     }
   }
