@@ -6009,7 +6009,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-27T19:38:21.893Z"
+    "performanceCheckedAt": "2026-12-29T00:09:14.604Z"
   },
   {
     "title": "Auralyne",
@@ -6057,7 +6057,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-27T19:38:22.539Z"
+    "performanceCheckedAt": "2026-12-29T00:09:14.614Z"
   },
   {
     "title": "Stillo",
@@ -6096,6 +6096,50 @@
         "copies",
         "cursor",
         "design"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-29T00:09:14.597Z"
+  },
+  {
+    "title": "Finance Resume Checker",
+    "productIdentity": "finance resume checker",
+    "description": "Free ATS check for finance resumes, scored 0–100. Free ATS check for finance resumes. Upload a PDF or DOCX; it is parsed in your browser, never uploaded. Scores 0–100 against 12 published rules (standard headings, single-column layout, dates, one page, action verbs, quantified results, JD keywords), each with a fix in your own wording. No account or scan limit. Paid plans add AI rewrites and DOCX export. Product Hunt topics: Productivity, Finance, Career Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/finance-resume-checker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/W2JDOFQVDACLWE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_FINANCE_TOOLS",
+    "facebookPostId": "1277980028738225_122132459301487454",
+    "facebookPublishedAt": "2026-12-29T00:10:36.784Z",
+    "publishedAt": "2026-12-28T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/finance-resume-checker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 9052597,
+    "imageUrl": "https://images.pexels.com/photos/9052597/pexels-photo-9052597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/person-holding-white-printed-papers-9052597/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [],
+      "specificWords": [
+        "100",
+        "account",
+        "action",
+        "against",
+        "browser",
+        "career",
+        "check",
+        "checker",
+        "dates",
+        "export",
+        "finance",
+        "headings"
       ]
     }
   }
