@@ -5772,7 +5772,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-21T22:31:03.338Z"
+    "performanceCheckedAt": "2026-12-29T21:49:50.729Z"
   },
   {
     "title": "Helix GTM",
@@ -5821,7 +5821,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-21T22:31:03.393Z"
+    "performanceCheckedAt": "2026-12-29T21:49:50.719Z"
   },
   {
     "title": "Buzzimo",
@@ -5867,7 +5867,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-24T20:34:52.386Z"
+    "performanceCheckedAt": "2026-12-29T21:49:50.725Z"
   },
   {
     "title": "resk-llm-ts",
@@ -5915,7 +5915,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-26T19:23:13.940Z"
+    "performanceCheckedAt": "2026-12-29T21:47:52.368Z"
   },
   {
     "title": "Usage Harbor",
@@ -5962,7 +5962,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-27T19:38:22.052Z"
+    "performanceCheckedAt": "2026-12-29T21:47:52.375Z"
   },
   {
     "title": "PageClues",
@@ -6140,6 +6140,53 @@
         "export",
         "finance",
         "headings"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-29T21:47:52.332Z"
+  },
+  {
+    "title": "21 ChatGPT Prompts for Freelancers",
+    "productIdentity": "21 chatgpt prompts for freelancers",
+    "description": "Copy-paste prompts for proposals, client emails & content. A free pack of 21 copy-paste ChatGPT prompts for freelancers: client proposals, client emails, social media content, Upwork profiles and weekly planning. Each prompt includes when to use it and [brackets] to fill in. Made by AI Workflow Daily, which publishes a new free AI tool or workflow every day. Product Hunt topics: Productivity, Freelance, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/21-chatgpt-prompts-for-freelancers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/OOOE6J3LZAVBYF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_MARKETING_TOOLS",
+    "facebookPostId": "1277980028738225_122132630655487454",
+    "facebookPublishedAt": "2026-12-29T21:51:28.931Z",
+    "publishedAt": "2026-12-29T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/21-chatgpt-prompts-for-freelancers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 6476373,
+    "imageUrl": "https://images.pexels.com/photos/6476373/pexels-photo-6476373.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/back-view-shot-of-a-person-working-on-his-computer-6476373/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [
+        "ema",
+        "openai"
+      ],
+      "events": [],
+      "specificWords": [
+        "brackets",
+        "chatgpt",
+        "client",
+        "content",
+        "copy-paste",
+        "daily",
+        "emails",
+        "every",
+        "freelance",
+        "freelancers",
+        "includes",
+        "listed"
       ]
     }
   }
