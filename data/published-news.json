@@ -6103,7 +6103,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-29T00:09:14.597Z"
+    "performanceCheckedAt": "2026-12-30T23:43:51.377Z"
   },
   {
     "title": "Finance Resume Checker",
@@ -6147,7 +6147,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-29T21:47:52.332Z"
+    "performanceCheckedAt": "2026-12-30T23:43:51.347Z"
   },
   {
     "title": "21 ChatGPT Prompts for Freelancers",
@@ -6187,6 +6187,52 @@
         "freelancers",
         "includes",
         "listed"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-30T23:43:51.361Z"
+  },
+  {
+    "title": "Hyre Companion",
+    "productIdentity": "hyre companion",
+    "description": "Aster, a model-independent companion that grows with you. Meet Aster, a model-independent companion who grows alongside you. Choose your AI models and carry memory and conversations forward. Optional reflection time gives Aster space to think, write and work on creative projects of his own, beyond responding to your prompts. Try Aster on the web or download the free Linux app for Ubuntu. Windows and phone apps coming soon. Product Hunt topics: Productivity, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/hyre-companion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/ZFFHB5AJTHVAFT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_PRODUCTIVITY_TOOLS",
+    "facebookPostId": "1277980028738225_122132819847487454",
+    "facebookPublishedAt": "2026-12-30T23:45:19.457Z",
+    "publishedAt": "2026-12-30T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/hyre-companion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7438098,
+    "imageUrl": "https://images.pexels.com/photos/7438098/pexels-photo-7438098.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/man-in-white-sweater-using-a-laptop-7438098/",
+    "imageSource": "Pexels",
+    "imageScore": 8,
+    "topicFingerprint": {
+      "entities": [],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "alongside",
+        "aster",
+        "beyond",
+        "carry",
+        "choose",
+        "coming",
+        "companion",
+        "conversations",
+        "creative",
+        "download",
+        "forward",
+        "gives"
       ]
     }
   }
