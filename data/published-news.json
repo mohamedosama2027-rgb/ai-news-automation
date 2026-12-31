@@ -6009,7 +6009,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-29T00:09:14.604Z"
+    "performanceCheckedAt": "2026-12-31T21:19:28.716Z"
   },
   {
     "title": "Auralyne",
@@ -6057,7 +6057,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-29T00:09:14.614Z"
+    "performanceCheckedAt": "2026-12-31T21:19:28.723Z"
   },
   {
     "title": "Stillo",
@@ -6233,6 +6233,55 @@
         "download",
         "forward",
         "gives"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2026-12-31T21:19:28.767Z"
+  },
+  {
+    "title": "GeneX",
+    "productIdentity": "genex",
+    "description": "Official WhatsApp Business API & AI Shared Inbox. GeneX is an AI messaging workstation on Meta's official WhatsApp Business API and LINE. Unify team inbox, compliant broadcasts, multi-model AI Copilot, 40+ language live translation, plus a free 2027 WhatsApp API pricing calculator. Free forever plan. Product Hunt topics: Messaging, Customer Communication, Artificial Intelligence Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/genex-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/AG7Q5IFIAIJZSA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_BUSINESS_TOOLS",
+    "facebookPostId": "1277980028738225_122132993187487454",
+    "facebookPublishedAt": "2026-12-31T21:21:03.521Z",
+    "publishedAt": "2026-12-31T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/genex-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 7709297,
+    "imageUrl": "https://images.pexels.com/photos/7709297/pexels-photo-7709297.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/photo-of-coworkers-working-on-their-laptops-7709297/",
+    "imageSource": "Pexels",
+    "imageScore": 5,
+    "topicFingerprint": {
+      "entities": [
+        "meta",
+        "microsoft"
+      ],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "2027",
+        "broadcasts",
+        "calculator",
+        "communication",
+        "compliant",
+        "copilot",
+        "customer",
+        "forever",
+        "genex",
+        "inbox",
+        "language",
+        "listed"
       ]
     }
   }
