@@ -6194,7 +6194,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-30T23:43:51.361Z"
+    "performanceCheckedAt": "2027-01-01T21:39:58.676Z"
   },
   {
     "title": "Hyre Companion",
@@ -6240,7 +6240,7 @@
       "comments": 0,
       "shares": 0
     },
-    "performanceCheckedAt": "2026-12-31T21:19:28.767Z"
+    "performanceCheckedAt": "2027-01-01T21:39:58.693Z"
   },
   {
     "title": "GeneX",
@@ -6282,6 +6282,54 @@
         "inbox",
         "language",
         "listed"
+      ]
+    },
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "performanceCheckedAt": "2027-01-01T21:39:58.690Z"
+  },
+  {
+    "title": "Clipping Harness",
+    "productIdentity": "clipping harness",
+    "description": "Turn long videos into edited clips, locally on your Mac. Drop in a long video. A local AI model finds the best moments, plans the edit, keeps the face in frame and adds word-by-word captions. Plain code checks every plan and sends bad ones back with a reason, so clips don't cut people off mid-sentence. You pick a version, leave notes and approve. Nothing is uploaded or posted for you. Free and open source (MIT), for Apple silicon Macs. It's early: runs take a while, and the AI's titles need a quick check. Product Hunt topics: Artificial Intelligence, GitHub, Video Listed on Product Hunt as free or open source.",
+    "link": "https://www.producthunt.com/products/clipping-harness?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "resourceLinks": [
+      "https://www.producthunt.com/r/H4N6ZZQLASR53D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29"
+    ],
+    "category": "AI_VIDEO_TOOLS",
+    "facebookPostId": "1277980028738225_122133164145487454",
+    "facebookPublishedAt": "2027-01-01T21:40:59.095Z",
+    "publishedAt": "2027-01-01T08:01:00Z",
+    "sourceUrl": "https://www.producthunt.com/products/clipping-harness?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai+news+%28ID%3A+300486%29",
+    "sourceName": "Product Hunt",
+    "imageId": 9317525,
+    "imageUrl": "https://images.pexels.com/photos/9317525/pexels-photo-9317525.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "imagePexelsUrl": "https://www.pexels.com/photo/laptop-with-video-editing-software-9317525/",
+    "imageSource": "Pexels",
+    "imageScore": 7.5,
+    "topicFingerprint": {
+      "entities": [
+        "apple"
+      ],
+      "events": [
+        "MODEL"
+      ],
+      "specificWords": [
+        "apple",
+        "approve",
+        "captions",
+        "check",
+        "checks",
+        "clipping",
+        "clips",
+        "early",
+        "edited",
+        "every",
+        "finds",
+        "frame"
       ]
     }
   }
